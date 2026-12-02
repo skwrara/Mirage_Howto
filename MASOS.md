@@ -1,6 +1,6 @@
 # Ensoniq Mirage DSK-8 MASOS編（GoTek搭載機）
 
-← [README（このマニュアルについて）](README.md)　／　[基本編（鍵盤演奏用）](KEYBOARD_SAMPLING.md)　／　[マルチサンプリング編](MULTISAMPLING.md)
+← [README（このマニュアルについて）](README.md)　／　[基本編（鍵盤演奏用）](KEYBOARD_SAMPLING.md)　／　[マルチサンプリング編](MULTISAMPLING.md)　／　[パラメーター一覧](PARAMETERS.md)
 
 草稿 v0.1
 
