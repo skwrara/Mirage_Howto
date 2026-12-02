@@ -1,6 +1,6 @@
 # Ensoniq Mirage DSK-8 マルチサンプリングガイド（GoTek搭載機・純正OS）
 
-← [README（このマニュアルについて）](README.md)　／　前編：[基本編（鍵盤演奏用）](KEYBOARD_SAMPLING.md)
+← [README（このマニュアルについて）](README.md)　／　前編：[基本編（鍵盤演奏用）](KEYBOARD_SAMPLING.md)　／　[MASOS編](MASOS.md)
 
 草稿 v0.1
 
@@ -192,6 +192,8 @@ LOWERとUPPERには、それぞれ**8つの「枠」**があります。Mirage�
 基本編の第2部の手順1と同じです。GoTekで User Library の **MirageBlankDisk.hfe** を選び、LOAD LOWER ＋ LOAD UPPER → 1 → ENTER。
 
 ## 手順2　枠をまっさらにする（リセット）
+> MASOSを使うと、この手順2と次の手順3の大部分を、テンプレートの読み込みで済ませられます（[MASOS編](MASOS.md)のレシピ4）。
+
 前の音の設定が枠に残っていると、思わぬトラブルになります。最初に一度、全部の枠を標準の状態に戻します。
 
 | 操作 | ポイント |
