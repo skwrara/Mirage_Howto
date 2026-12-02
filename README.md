@@ -1,4 +1,4 @@
-# Ensoniq Mirage DSK-8 サンプリング・マニュアル
+# Ensoniq Mirage DSK-8 How To（使い方マニュアル）
 
 Ensoniq Mirage DSK-8 の音色の読み込み・編集・保存と、サンプリングの実践マニュアルです。
 演奏まわりの機能（MIDI、シーケンサー）は扱いません。
