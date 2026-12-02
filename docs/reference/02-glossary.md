@@ -25,7 +25,7 @@
 | ループ | 音の一部をくり返して、押している間ずっと鳴らす機能 | [ループ](../deep/02-loops.md) |
 | コーラス | 2つのオシレーターの音程を少しずらして、音を厚くする効果 | [音作りのアイデア](../deep/03-sound-design.md#chorus) |
 | マルチサンプリング | 複数の音を録って鍵盤に並べること | [マルチサンプリング](../deep/04-multisampling.md) |
-| OS | Mirageを動かすProgram。起動時にディスクから読み込む | [MASOS](../deep/06-masos.md#what) |
+| OS | Mirageを動かすプログラム。起動時にディスクから読み込む | [MASOS](../deep/06-masos.md#what) |
 | 標準OS（Mirage OS） | ふつうのOS。演奏用。シーケンサーが使える | [MASOS](../deep/06-masos.md#what) |
 | MASOS | 音作り用のOS。波形の編集ができる。シーケンサーは使えない | [MASOS](../deep/06-masos.md) |
 | GoTek | フロッピーの代わりにUSBメモリを使う装置 | [GoTekとディスク](../basics/02-gotek-and-disks.md) |
