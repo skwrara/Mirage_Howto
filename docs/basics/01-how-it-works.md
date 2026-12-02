@@ -3,7 +3,7 @@
 [README](../../README.md)　›　ルート1：基本　›　1. Mirageのしくみ
 
 > **このページでできること**
-> Mirageの音色とディスクの構造、LOWER/UPPERの関係、パネル操作の型。以降のページはすべて、この組み合わせの応用です。
+> Mirageの音色とディスクの構造、Lower/Upperの関係、パネル操作の型。以降のページはすべて、この組み合わせの応用です。
 
 ---
 
@@ -29,14 +29,14 @@ Lower Sound（またはUpper Sound）
 - **Program**：鳴らし方の設定。Wavesampleは共通のまま、Programを切り替えるだけで音色が変わる
 - サンプリングで差し替わるのは Wavesample だけ。**Program は直前に読み込んだ音色のものが残る**（→ [はじめての録音](06-first-recording.md) で空ディスクを読み込む理由）
 
-## 2. LOWERとUPPERは独立した2台
+## 2. LowerとUpperは独立した2台
 
-鍵盤は左右に分かれ、**LOWERとUPPERはパラメーターを一切共有しない、独立した2つの音色**として動きます。メモリもそれぞれ64KB（標準設定で約2.2秒分）を持ちます。
+鍵盤は左右に分かれ、**LowerとUpperはパラメーターを一切共有しない、独立した2つの音色**として動きます。メモリもそれぞれ64KB（標準設定で約2.2秒分）を持ちます。
 
 ```
  鍵盤番号  1 ............................ 31 | 32 ......................... 61
           C                            F# | G                            C
-          ←────────── LOWER ────────────→ | ←────────── UPPER ──────────→
+          ←────────── Lower ────────────→ | ←────────── Upper ──────────→
                        ↑                                   ↑
                Unityキー：E（17番目）               Unityキー：A（46番目）
 ```
@@ -59,9 +59,9 @@ Lower Sound（またはUpper Sound）
 |---|---|
 | `PARAM → 番号2桁 → VALUE → ▲/▼` | パラメーターを選んで値を変える。すべての設定はこの型 |
 | `0/PROG` | 操作対象（L/U）の確認・切り替え。`0/PROG → 1〜4` でProgramの切り替え |
-| `LOAD UPPER / LOWER → 1〜3 → ENTER` | ディスクから音色を読み込む（→ [音色を読み込む](03-load-sounds.md)） |
+| `LOAD UPPER / Lower → 1〜3 → ENTER` | ディスクから音色を読み込む（→ [音色を読み込む](03-load-sounds.md)） |
 | `PARAM → 11 / 12 / 13 → 1〜3 → ENTER` | Lower / Upper / 両方を保存（→ [保存とプリセット管理](05-save-and-presets.md)） |
-| `SAMPLE LOWER / UPPER → ENTER` | サンプリング（→ [はじめての録音](06-first-recording.md)） |
+| `SAMPLE LOWER / Upper → ENTER` | サンプリング（→ [はじめての録音](06-first-recording.md)） |
 | `ENTER` / `CANCEL` | 実行 / 取り消し。ENTER前ならCANCELで安全に中止できる |
 
 - パラメーター番号の1桁目を押した時点で `L` か `U` が点滅し、操作対象がわかる

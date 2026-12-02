@@ -4,7 +4,7 @@
 
 詳しい手順 → [はじめての録音](06-first-recording.md)
 
-## 録音の流れ（LOWER）
+## 録音の流れ（Lower）
 1. GoTekで「User Library」の **MirageBlankDisk.hfe** を選ぶ → **LOAD LOWER + LOAD UPPER → 1 → ENTER**
 2. **0/PROG** で「L」を確認
 3. 設定：[26]=1　[73]=34　[74]=90　[75]=on　[76]=10　[77]=oF
@@ -13,10 +13,10 @@
 6. 左側の **E**（左から17番目）がUnityキー
 7. 音程：[67]＝オクターブ、[68]＝細かく（変えたら弾き直す）
 8. 61鍵で鳴らす：[26]=1 → [72]=61（録り直したらやり直し）
-9. 保存：GoTekで自分用ファイルを選ぶ → **PARAM 1 1**（左右なら 1 3）→ 番号1〜3 → **ENTER**
+9. 保存：自分用プリセットを挿入 → `PARAM → 11`（左右なら `13`）→ `1〜3` → `ENTER`
 
 ## 読み込み・保存
-- 読み込み：GoTekで挿入 → `LOAD LOWER / UPPER → 1〜3 → ENTER`
+- 読み込み：GoTekで挿入 → `LOAD LOWER / Upper → 1〜3 → ENTER`
 - Program切り替え：`0/PROG → 1〜4`
 - ライブラリを61鍵で：`PARAM → 26 → 1` → `PARAM → 72 → 61`
 - 保存：自分用プリセットを挿入 → `PARAM → 11 / 12 / 13 → 1〜3 → ENTER`
@@ -24,16 +24,16 @@
 ## よく使うパラメーター
 | 番号 | 内容 | いつもの値 |
 |---|---|---|
-| [11]/[12]/[13] | 保存（LOWER/UPPER/両方） | — |
+| [11]/[12]/[13] | Save Lower / Upper / Both | — |
 | [26] | Wavesample Select | 1 |
-| [67]・[68] | 音程（オクターブ・細かく） | — |
-| [69] | 枠の音量 | 63（最大） |
-| [72] | Top Key | LOWER 31／UPPER 61（全鍵なら LOWER を 61） |
-| [73] | サンプルタイム | 34 |
-| [74] | 入力フィルター | 90 |
-| [75] | ライン入力 | on |
-| [76] | 録音開始の感度 | 10 |
-| [77] | マルチサンプリング | oF |
+| [67]・[68] | Relative Tuning Coarse / Fine | — |
+| [69] | Relative Amplitude | 63（最大） |
+| [72] | Top Key | Lower 31／Upper 61（全鍵なら Lower を 61） |
+| [73] | Sample Time Adjust | 34 |
+| [74] | Input Filter Freq | 90 |
+| [75] | Line Level Input | on |
+| [76] | Sampling Threshold | 10 |
+| [77] | User Multisampling | oF |
 
 ## 困ったら
 | 症状 | まず確認 |

@@ -19,23 +19,23 @@
 
 ## 1つの音に4種類の鳴らし方を仕込む
 
-録った音は1つのまま、鳴らし方（プログラム1〜4）を4種類用意して、ライブ中に一瞬で切り替えます。
+録った音は1つのまま、鳴らし方（Program1〜4）を4種類用意して、ライブ中に一瞬で切り替えます。
 
 1. **0/PROG** で「L1」になっていることを確認する
-2. プログラム1を2・3・4にコピーする：**PARAM → 1 → 5 → 2 → ENTER**（同じように 3、4 にも）
-   [[15]](../reference/01-parameters.md#p15) はLOWERへのコピー、[[16]](../reference/01-parameters.md#p16) はUPPERへのコピーです
-3. **0/PROG → 2** でプログラム2を選んで、鳴らし方を変える。3・4も同様に
+2. Program1を2・3・4にコピーする：**PARAM → 1 → 5 → 2 → ENTER**（同じように 3、4 にも）
+   [[15]](../reference/01-parameters.md#p15) はLowerへのコピー、[[16]](../reference/01-parameters.md#p16) はUpperへのコピーです
+3. **0/PROG → 2** でProgram2を選んで、鳴らし方を変える。3・4も同様に
 4. [11] で保存する（4つまとめて保存される）
 
-| プログラム | ねらい | 変えるところ |
+| Program | ねらい | 変えるところ |
 |---|---|---|
-| 2 | ふわっとしたパッド | [[50]](../reference/01-parameters.md#p50) 立ち上がり を大きく（15〜20）、[[54]](../reference/01-parameters.md#p54) 余韻 を大きく（15〜20） |
-| 3 | スタッカート | [[53]](../reference/01-parameters.md#p53) 押している間の音量 を 0、[[52]](../reference/01-parameters.md#p52) 下がる速さ を小さく（3〜8）、[54] を小さく |
-| 4 | こもった音・くせのある音 | [[36]](../reference/01-parameters.md#p36) 明るさ を下げる、[[37]](../reference/01-parameters.md#p37) クセ を少し上げる |
+| 2 | ふわっとしたパッド | [[50]](../reference/01-parameters.md#p50) Attack を大きく（15〜20）、[[54]](../reference/01-parameters.md#p54) Release を大きく（15〜20） |
+| 3 | スタッカート | [[53]](../reference/01-parameters.md#p53) Sustain を 0、[[52]](../reference/01-parameters.md#p52) Decay を小さく（3〜8）、[54] を小さく |
+| 4 | こもった音・くせのある音 | [[36]](../reference/01-parameters.md#p36) Filter Cutoff を下げる、[[37]](../reference/01-parameters.md#p37) Filter Resonance を少し上げる |
 
 - 音程（[67]・[68]）や音量（[69]）は、録った音に付いている設定なので4つ共通です
 - 左右で同じ番号を一緒に切り替えるなら [[25]](../reference/01-parameters.md#p25) を on に
-- 下のコーラスやタッチの設定も、プログラムごとに違う値にできます
+- 下のコーラスやタッチの設定も、Programごとに違う値にできます
 
 <a id="chorus"></a>
 
@@ -43,9 +43,9 @@
 
 Mirageは1音ごとに2つの発音回路（オシレーター）で同じ音を鳴らしています。片方の音程を少しずらすと、うなりが生まれて厚く広がります。パッド、ストリングス、声、エレピに効きます。発音数（8音）は減りません。
 
-1. [[34]](../reference/01-parameters.md#p34) 混ぜ具合 を **32**（半々）にする
-2. [[35]](../reference/01-parameters.md#p35) 混ぜ具合のタッチ反応 を **1** にする（0 だと [34] が効かず、ホイール操作になる）
-3. 弾きながら [[33]](../reference/01-parameters.md#p33) デチューン を少しずつ上げる
+1. [[34]](../reference/01-parameters.md#p34) Osc Mix を **32**（半々）にする
+2. [[35]](../reference/01-parameters.md#p35) Mix Velocity Sensitivity を **1** にする（0 だと [34] が効かず、ホイール操作になる）
+3. 弾きながら [[33]](../reference/01-parameters.md#p33) Osc Detune を少しずつ上げる
    - 小さい値：ゆっくりうねる、フランジャーのような効果
    - 大きい値：はっきりした厚み（上げすぎると音程が狂って聞こえる）
 
@@ -60,12 +60,12 @@ Mirageは1音ごとに2つの発音回路（オシレーター）で同じ音を
 
 強く弾くと大きく・明るく・速く立ち上がり、弱く弾くと小さく・暗く・柔らかく。生楽器のような弾き心地にします。
 
-1. **音量**：[[51]](../reference/01-parameters.md#p51) 頂点の音量 を少し下げて余裕を作り、[[56]](../reference/01-parameters.md#p56) を上げる
-2. **明るさ**：[36] 明るさ を少し下げてから、[[46]](../reference/01-parameters.md#p46) を上げる
+1. **音量**：[[51]](../reference/01-parameters.md#p51) Peak を少し下げて余裕を作り、[[56]](../reference/01-parameters.md#p56) を上げる
+2. **明るさ**：[36] Filter Cutoff を少し下げてから、[[46]](../reference/01-parameters.md#p46) を上げる
    - 明るさがすぐ消えてしまうなら、[[42]](../reference/01-parameters.md#p42) を大きくするか [[43]](../reference/01-parameters.md#p43) を上げる
-3. **立ち上がり**：[50] 立ち上がり を少し遅くしてから、[[55]](../reference/01-parameters.md#p55) を上げる
+3. **立ち上がり**：[50] Attack を少し遅くしてから、[[55]](../reference/01-parameters.md#p55) を上げる
 
-- 自分のタッチに合わせるなら [[23]](../reference/01-parameters.md#p23) 鍵盤のタッチ感度（強く弾く人は小さく）
+- 自分のタッチに合わせるなら [[23]](../reference/01-parameters.md#p23) Velocity Sensitivity（強く弾く人は小さく）
 - 明るさは「削る」ことしかできません。元の録音が明るいほど、タッチで変化をつけやすくなります
 - 鍵盤を離す速さで余韻を変える設定もあります（[[59]](../reference/01-parameters.md#p59)）
 
@@ -83,7 +83,7 @@ Mirageの8ビットらしいザラつきや、こもった質感を、あえて�
 | 細かいノイズを混ぜる | わざと小さいレベルで録り、[[69]](../reference/01-parameters.md#p69) や出力側で音量を戻す |
 
 - 録音時のザラつきは、あとから取れません。**元の素材は必ず残しておく**
-- ザラつきが耳に痛いときは、[36] 明るさ や [[71]](../reference/01-parameters.md#p71) 明るさの上限 で高音だけ削る
+- ザラつきが耳に痛いときは、[36] Filter Cutoff や [[71]](../reference/01-parameters.md#p71) Maximum Filter Freq で高音だけ削る
 
 <a id="halfspeed"></a>
 
