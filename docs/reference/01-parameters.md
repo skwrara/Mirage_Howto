@@ -37,13 +37,13 @@
 | [[28]](#p28) | Mix Mode（ミックスモード） | on／oF（ふつうoF） | Program | 両方 | 2つのオシレーターに、隣り合う2つのWavesampleの音を鳴らさせる |
 | [[29]](#p29) | Monophonic Mode（モノモード） | on／oF | Program | 両方 | 同時に1音しか鳴らないようにする |
 | [[30]](#p30) | Local On/Off（ローカル） | on／oF | 全体 | 両方 | 鍵盤を弾いたとき、Mirage自身が鳴るか |
-| [[31]](#p31) | LFO Speed（揺れの速さ（LFO）） | 00〜99 | Program | 両方 | ビブラート（音程の揺れ）の速さ |
-| [[32]](#p32) | LFO Depth（揺れの深さ（LFO）） | 00〜99 | Program | 両方 | ビブラートの深さ |
+| [[31]](#p31) | LFO Speed（揺れの速さ） | 00〜99 | Program | 両方 | ビブラート（音程の揺れ）の速さ |
+| [[32]](#p32) | LFO Depth（揺れの深さ） | 00〜99 | Program | 両方 | ビブラートの深さ |
 | [[33]](#p33) | Osc Detune（デチューン） | 00〜99 | Program | 両方 | 2つ目のオシレーターの音程を少し上げる |
 | [[34]](#p34) | Osc Mix（オシレーターの混ぜ具合） | 00〜63 | Program | 両方 | 2つのオシレーターの音量バランス |
 | [[35]](#p35) | Mix Velocity Sensitivity（混ぜ具合のタッチ反応） | 00〜31 | Program | 両方 | 強く弾くほど2つ目のオシレーターが混ざるようにする |
-| [[36]](#p36) | Filter Cutoff（明るさ（フィルター）） | 00〜99 | Program | 両方 | 音の明るさ（高音をどこまで通すか） |
-| [[37]](#p37) | Filter Resonance（クセ（レゾナンス）） | 00〜40 | Program | 両方 | フィルターの効き目の周波数を強調する |
+| [[36]](#p36) | Filter Cutoff（明るさ） | 00〜99 | Program | 両方 | 音の明るさ（高音をどこまで通すか） |
+| [[37]](#p37) | Filter Resonance（クセ） | 00〜40 | Program | 両方 | フィルターの効き目の周波数を強調する |
 | [[38]](#p38) | Filter Keyboard Tracking（明るさの鍵盤追従） | 00〜04 | Program | 両方 | 高い鍵盤ほど明るく、低い鍵盤ほど暗くする |
 | [[40]](#p40) | Filter Attack（明るさの立ち上がり） | 00〜31 | Program | 両方 | 明るさが頂点まで上がる速さ。0で即座、31で約30秒 |
 | [[41]](#p41) | Filter Peak（明るさの頂点） | 00〜31 | Program | 両方 | 立ち上がりで到達する明るさ |
@@ -71,9 +71,9 @@
 | [[63]](#p63) | Loop End（ループの終わり） | 00〜FF（ページ） | Wavesample | 両方 | くり返す区間の終わり |
 | [[64]](#p64) | Loop End Fine（ループの終わりの微調整） | 00〜FF | Wavesample | 両方 | ループの終わりを、ページの中で細かく調整する |
 | [[65]](#p65) | Loop Switch（ループ） | on／oF | Wavesample | 両方 | ループのon／oF。末尾カットのスイッチにもなる |
-| [[66]](#p66) | Wavesample Rotate（音をずらす（1サンプルずつ）） | ▲▼で実行 | Wavesample | 両方 | 今のWavesampleの音を、1サンプルずつ前後にずらす |
-| [[67]](#p67) | Relative Tuning Coarse（音程（オクターブ）） | 00〜07 | Wavesample | 両方 | このWavesampleの音程を1オクターブ単位で変える |
-| [[68]](#p68) | Relative Tuning Fine（音程（細かく）） | 00〜FF | Wavesample | 両方 | このWavesampleの音程を細かく変える |
+| [[66]](#p66) | Wavesample Rotate（音をずらす） | ▲▼で実行 | Wavesample | 両方 | 今のWavesampleの音を、1サンプルずつ前後にずらす |
+| [[67]](#p67) | Relative Tuning Coarse（音程） | 00〜07 | Wavesample | 両方 | このWavesampleの音程を1オクターブ単位で変える |
+| [[68]](#p68) | Relative Tuning Fine（音程） | 00〜FF | Wavesample | 両方 | このWavesampleの音程を細かく変える |
 | [[69]](#p69) | Relative Amplitude（Wavesampleの音量） | 00〜63 | Wavesample | 両方 | このWavesampleだけの音量 |
 | [[70]](#p70) | Relative Filter Freq（Wavesampleの明るさの補正） | 00〜99 | Wavesample | 両方 | このWavesampleだけ、明るさを足し引きする |
 | [[71]](#p71) | Maximum Filter Freq（明るさの上限） | 00〜99 | Wavesample | 両方 | このWavesampleの明るさが、どれだけ上がっても超えない上限 |
@@ -90,16 +90,16 @@
 | [[82]](#p82) | MIDI Channel（MIDIチャンネル） | 01〜16 | 全体 | 両方 | MIDIの送受信チャンネル |
 | [[83]](#p83) | MIDI Thru（MIDIスルー） | on／oF | 全体 | 両方 | 受けたMIDIをそのまま送り出すか |
 | [[84]](#p84) | MIDI Function Enable（MIDIで扱う情報） | 0〜3（標準2） | 全体 | 両方 | MIDIで送受信する情報の種類 |
-| [[85]](#p85) | External Clock（外部クロック（標準OS）） | on／oF | 全体 | 標準OSのみ | シーケンサーを外部のMIDIクロックに合わせるか |
-| [[85]（MASOS）](#p85m) | Source Start Page（編集範囲の始まり（ページ）） | 00〜FF | 全体 | MASOSのみ | 波形編集する範囲の始まりのページ（標準00） |
-| [[86]（MASOS）](#p86m) | Source Start Sample（編集範囲の始まり（位置）） | 00〜FF | 全体 | MASOSのみ | 始まりのページの中の位置（標準00） |
-| [[87]](#p87) | Internal Clock Rate（シーケンサーの速さ（標準OS）） | 00〜99（録音時48） | 全体 | 標準OSのみ | シーケンスの再生速度 |
-| [[87]（MASOS）](#p87m) | Source End Page（編集範囲の終わり（ページ）） | 00〜FF | 全体 | MASOSのみ | 波形編集する範囲の終わりのページ（標準01） |
-| [[88]](#p88) | Sequencer Loop（シーケンサーのくり返し（標準OS）） | on／oF | 全体 | 標準OSのみ | シーケンスをくり返し再生するか |
-| [[88]（MASOS）](#p88m) | Source End Sample（編集範囲の終わり（位置）） | 00〜FF | 全体 | MASOSのみ | 終わりのページの中の位置（標準FF）。Wavesampleの最後のページならEF |
-| [[89]](#p89) | Footswitch Select（フットスイッチの働き（標準OS）） | on／oF | 全体 | 標準OSのみ | フットスイッチをサステイン用にするか、シーケンサーの操作用にするか |
-| [[89]（MASOS）](#p89m) | Destination Start Page（書き込み先（ページ）） | 00〜FF | 全体 | MASOSのみ | コピー・足し合わせの結果を書き込む場所のページ（標準00） |
-| [[90]（MASOS）](#p90m) | Destination Start Sample（書き込み先（位置）） | 00〜FF | 全体 | MASOSのみ | 書き込み先のページの中の位置（標準00） |
+| [[85]](#p85) | External Clock（外部クロック） | on／oF | 全体 | 標準OSのみ | シーケンサーを外部のMIDIクロックに合わせるか |
+| [[85]（MASOS）](#p85m) | Source Start Page（編集範囲の始まり） | 00〜FF | 全体 | MASOSのみ | 波形編集する範囲の始まりのページ（標準00） |
+| [[86]（MASOS）](#p86m) | Source Start Sample（編集範囲の始まり） | 00〜FF | 全体 | MASOSのみ | 始まりのページの中の位置（標準00） |
+| [[87]](#p87) | Internal Clock Rate（シーケンサーの速さ） | 00〜99（録音時48） | 全体 | 標準OSのみ | シーケンスの再生速度 |
+| [[87]（MASOS）](#p87m) | Source End Page（編集範囲の終わり） | 00〜FF | 全体 | MASOSのみ | 波形編集する範囲の終わりのページ（標準01） |
+| [[88]](#p88) | Sequencer Loop（シーケンサーのくり返し） | on／oF | 全体 | 標準OSのみ | シーケンスをくり返し再生するか |
+| [[88]（MASOS）](#p88m) | Source End Sample（編集範囲の終わり） | 00〜FF | 全体 | MASOSのみ | 終わりのページの中の位置（標準FF）。Wavesampleの最後のページならEF |
+| [[89]](#p89) | Footswitch Select（フットスイッチの働き） | on／oF | 全体 | 標準OSのみ | フットスイッチをサステイン用にするか、シーケンサーの操作用にするか |
+| [[89]（MASOS）](#p89m) | Destination Start Page（書き込み先） | 00〜FF | 全体 | MASOSのみ | コピー・足し合わせの結果を書き込む場所のページ（標準00） |
+| [[90]（MASOS）](#p90m) | Destination Start Sample（書き込み先） | 00〜FF | 全体 | MASOSのみ | 書き込み先のページの中の位置（標準00） |
 | [[93]](#p93) | External Filter Freq（外付け入力フィルター） | 0〜25 | 全体 | MASOSのみ | 別売りの入力フィルター用（ふつうは使わない） |
 | [[94]](#p94) | Destination Bank（書き込み先の側） | LO／UP | 全体 | MASOSのみ | コピー・足し合わせの結果をLower・Upperのどちらに書くか |
 | [[95]](#p95) | Scale Start Factor（音量変化の始まりの倍率） | 00〜FF（標準00） | 全体 | MASOSのみ | ファンクション4（Sc）で、範囲の始まりの音量倍率 |
@@ -341,7 +341,7 @@ on／oF　／　Program　／　OS：両方
 
 <a id="p31"></a>
 
-### [31] LFO Speed（揺れの速さ（LFO））
+### [31] LFO Speed（揺れの速さ）
 
 00〜99　／　Program　／　OS：両方
 
@@ -351,7 +351,7 @@ on／oF　／　Program　／　OS：両方
 
 <a id="p32"></a>
 
-### [32] LFO Depth（揺れの深さ（LFO））
+### [32] LFO Depth（揺れの深さ）
 
 00〜99　／　Program　／　OS：両方
 
@@ -394,7 +394,7 @@ on／oF　／　Program　／　OS：両方
 
 <a id="p36"></a>
 
-### [36] Filter Cutoff（明るさ（フィルター））
+### [36] Filter Cutoff（明るさ）
 
 00〜99　／　Program　／　OS：両方
 
@@ -405,7 +405,7 @@ on／oF　／　Program　／　OS：両方
 
 <a id="p37"></a>
 
-### [37] Filter Resonance（クセ（レゾナンス））
+### [37] Filter Resonance（クセ）
 
 00〜40　／　Program　／　OS：両方
 
@@ -586,7 +586,7 @@ on／oF　／　Wavesample　／　OS：両方
 
 <a id="p66"></a>
 
-### [66] Wavesample Rotate（音をずらす（1サンプルずつ））
+### [66] Wavesample Rotate（音をずらす）
 
 ▲▼で実行　／　Wavesample　／　OS：両方
 
@@ -596,7 +596,7 @@ on／oF　／　Wavesample　／　OS：両方
 
 <a id="p67"></a>
 
-### [67] Relative Tuning Coarse（音程（オクターブ））
+### [67] Relative Tuning Coarse（音程）
 
 00〜07　／　Wavesample　／　OS：両方
 
@@ -607,7 +607,7 @@ on／oF　／　Wavesample　／　OS：両方
 
 <a id="p68"></a>
 
-### [68] Relative Tuning Fine（音程（細かく））
+### [68] Relative Tuning Fine（音程）
 
 00〜FF　／　Wavesample　／　OS：両方
 
@@ -780,7 +780,7 @@ on／oF　／　全体　／　OS：両方
 
 <a id="p85"></a>
 
-### [85] External Clock（外部クロック（標準OS））
+### [85] External Clock（外部クロック）
 
 on／oF　／　全体　／　OS：標準OSのみ
 
@@ -790,7 +790,7 @@ on／oF　／　全体　／　OS：標準OSのみ
 
 <a id="p87"></a>
 
-### [87] Internal Clock Rate（シーケンサーの速さ（標準OS））
+### [87] Internal Clock Rate（シーケンサーの速さ）
 
 00〜99（録音時48）　／　全体　／　OS：標準OSのみ
 
@@ -800,7 +800,7 @@ on／oF　／　全体　／　OS：標準OSのみ
 
 <a id="p88"></a>
 
-### [88] Sequencer Loop（シーケンサーのくり返し（標準OS））
+### [88] Sequencer Loop（シーケンサーのくり返し）
 
 on／oF　／　全体　／　OS：標準OSのみ
 
@@ -810,7 +810,7 @@ on／oF　／　全体　／　OS：標準OSのみ
 
 <a id="p89"></a>
 
-### [89] Footswitch Select（フットスイッチの働き（標準OS））
+### [89] Footswitch Select（フットスイッチの働き）
 
 on／oF　／　全体　／　OS：標準OSのみ
 
@@ -832,12 +832,12 @@ on／oF　／　全体　／　OS：標準OSのみ
 
 | 番号 | 名前 | 範囲 | はたらき |
 |---|---|---|---|
-| [85]（MASOS） | Source Start Page（編集範囲の始まり（ページ）） | 00〜FF | 波形編集する範囲の始まりのページ（標準00） |
-| [86]（MASOS） | Source Start Sample（編集範囲の始まり（位置）） | 00〜FF | 始まりのページの中の位置（標準00） |
-| [87]（MASOS） | Source End Page（編集範囲の終わり（ページ）） | 00〜FF | 波形編集する範囲の終わりのページ（標準01） |
-| [88]（MASOS） | Source End Sample（編集範囲の終わり（位置）） | 00〜FF | 終わりのページの中の位置（標準FF）。Wavesampleの最後のページならEF |
-| [89]（MASOS） | Destination Start Page（書き込み先（ページ）） | 00〜FF | コピー・足し合わせの結果を書き込む場所のページ（標準00） |
-| [90]（MASOS） | Destination Start Sample（書き込み先（位置）） | 00〜FF | 書き込み先のページの中の位置（標準00） |
+| [85]（MASOS） | Source Start Page（編集範囲の始まり） | 00〜FF | 波形編集する範囲の始まりのページ（標準00） |
+| [86]（MASOS） | Source Start Sample（編集範囲の始まり） | 00〜FF | 始まりのページの中の位置（標準00） |
+| [87]（MASOS） | Source End Page（編集範囲の終わり） | 00〜FF | 波形編集する範囲の終わりのページ（標準01） |
+| [88]（MASOS） | Source End Sample（編集範囲の終わり） | 00〜FF | 終わりのページの中の位置（標準FF）。Wavesampleの最後のページならEF |
+| [89]（MASOS） | Destination Start Page（書き込み先） | 00〜FF | コピー・足し合わせの結果を書き込む場所のページ（標準00） |
+| [90]（MASOS） | Destination Start Sample（書き込み先） | 00〜FF | 書き込み先のページの中の位置（標準00） |
 
 - **使うとき**：MASOSで波形編集（ファンクション）を使うとき
 - **関係**：[[94]](#p94)
