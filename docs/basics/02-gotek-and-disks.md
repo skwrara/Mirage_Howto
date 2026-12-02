@@ -1,9 +1,9 @@
 # GoTekとディスク
 
+[README](../../README.md)　›　ルート1：基本　›　2. GoTekとディスク
+
 > **このページでできること**
 > GoTek（USBメモリ式のフロッピーエミュレーター）の操作、USBメモリの中身、パソコンでのファイル管理とバックアップ。
-
-[← README](../../README.md)
 
 ---
 
@@ -64,4 +64,4 @@ USBメモリはいつか壊れます。自分で作ったプリセットは、�
 
 ---
 
-**次に読む** → [音色を読み込む](03-load-sounds.md)
+[← 前：Mirageのしくみ](01-how-it-works.md)　｜　[README](../../README.md)　｜　[次：音色を読み込む →](03-load-sounds.md)

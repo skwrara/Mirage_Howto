@@ -1,9 +1,9 @@
 # 音色を読み込む
 
+[README](../../README.md)　›　ルート1：基本　›　3. 音色を読み込む
+
 > **このページでできること**
 > ファクトリーのライブラリや自分のプリセットから音色を読み込み、Programを切り替え、Splitなしで61鍵に鳴らす。
-
-[← README](../../README.md)
 
 ---
 
@@ -63,4 +63,4 @@ Lower側のサンプルだけを使うと決め、Top Keyで全鍵盤に割り�
 
 ---
 
-**次に読む** → [音色を編集する](04-edit-sounds.md)
+[← 前：GoTekとディスク](02-gotek-and-disks.md)　｜　[README](../../README.md)　｜　[次：音色を編集する →](04-edit-sounds.md)

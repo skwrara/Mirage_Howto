@@ -1,9 +1,9 @@
-# 61鍵で弾く：鍵盤全体で1つの楽器にする
+# 61鍵で弾く
+
+[README](../../README.md)　›　ルート2：サンプリング　›　7. 61鍵で弾く
 
 > **このページでできること**
 > 録った音を61鍵で弾く。手軽な方法Aと、音質を優先する方法B。
-
-[← README](../../README.md)
 
 ---
 
@@ -85,4 +85,4 @@ LOWERに低めの音、UPPERに高めの音を録って、61鍵で1つの楽器�
 
 ---
 
-**次に読む** → [保存とプリセット管理](05-save-and-presets.md)　／　もっと知りたい → [音質と音程のしくみ](../deep/01-sample-rate-and-pitch.md)
+[← 前：はじめての録音](06-first-recording.md)　｜　[README](../../README.md)　｜　[次：困ったとき →](08-troubleshooting.md)

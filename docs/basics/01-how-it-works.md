@@ -1,9 +1,9 @@
 # Mirageのしくみ
 
+[README](../../README.md)　›　ルート1：基本　›　1. Mirageのしくみ
+
 > **このページでできること**
 > Mirageの音色とディスクの構造、LOWER/UPPERの関係、パネル操作の型。以降のページはすべて、この組み合わせの応用です。
-
-[← README](../../README.md)
 
 ---
 
@@ -79,4 +79,4 @@ Lower Sound（またはUpper Sound）
 
 ---
 
-**次に読む** → [GoTekとディスク](02-gotek-and-disks.md)
+[README](../../README.md)　｜　[次：GoTekとディスク →](02-gotek-and-disks.md)

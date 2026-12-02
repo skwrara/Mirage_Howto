@@ -1,9 +1,9 @@
 # はじめての録音
 
+[README](../../README.md)　›　ルート2：サンプリング　›　6. はじめての録音
+
 > **このページでできること**
 > 1つの音をLowerに録り、鍵盤で弾けるようにして保存する。印刷用（[早見表](quick-reference.md)と一緒に）。
-
-[← README](../../README.md)
 
 ---
 
@@ -84,4 +84,4 @@ GoTekで自分用プリセットを挿入 → PARAM → 11 → 1〜3 → ENTER
 
 ---
 
-**次に読む** → [61鍵で弾く](07-play-61-keys.md)
+[← 前：保存とプリセット管理](05-save-and-presets.md)　｜　[README](../../README.md)　｜　[次：61鍵で弾く →](07-play-61-keys.md)

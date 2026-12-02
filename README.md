@@ -39,7 +39,7 @@ Ensoniq Mirage DSK-8 の音色の読み込み・編集・保存と、サンプ�
 | [音質と音程のしくみ](docs/deep/01-sample-rate-and-pitch.md) | もっと長く録る、高音をきれいに録る。サンプリング周波数とUnityキーの関係 |
 | [ループ](docs/deep/02-loops.md) | 音を伸ばす、フレーズをくり返す、録った音からシンセの音を作る |
 | [音作りのアイデア](docs/deep/03-sound-design.md) | 4つの鳴らし方、コーラス、タッチ、ローファイ、半速録音、逆再生 |
-| [マルチサンプリング：しくみと手順](docs/deep/04-multisampling.md) | 最大16音を鍵盤に並べる |
+| [マルチサンプリング](docs/deep/04-multisampling.md) | 最大16音を鍵盤に並べる |
 | [マルチサンプリングのレシピ](docs/deep/05-multisampling-recipes.md) | 61鍵に4音、ドラムキットなど |
 | [MASOS](docs/deep/06-masos.md) | 音作り用のOSとは何か。GoTekでの切り替え方 |
 | [MASOSで波形を編集する](docs/deep/07-masos-editing.md) | 逆再生、フェード、コピー、2つの波形を混ぜる |

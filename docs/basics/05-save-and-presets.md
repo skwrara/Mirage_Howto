@@ -1,9 +1,9 @@
 # 保存とプリセット管理
 
+[README](../../README.md)　›　ルート1：基本　›　5. 保存とプリセット管理
+
 > **このページでできること**
 > 音色を保存する。MirageBlankDisk.hfe から自分用のプリセットを作り、迷わないように管理する。
-
-[← README](../../README.md)
 
 ---
 
@@ -56,4 +56,4 @@ GoTekでディスク容量が実質無制限になったぶん、「どこに何
 
 ---
 
-**次に読む** → [はじめての録音](06-first-recording.md)
+[← 前：音色を編集する](04-edit-sounds.md)　｜　[README](../../README.md)　｜　[次：はじめての録音 →](06-first-recording.md)

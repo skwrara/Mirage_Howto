@@ -1,10 +1,10 @@
-# MASOS：音作り用のOSと、GoTekでの切り替え
+# MASOS
+
+[README](../../README.md)　›　ルート3：作り込み　›　6. MASOS
 
 > **このページでできること**
 > MASOS（マソス）とは何かを理解し、GoTekで標準OSとMASOSを切り替えられるようになります。
 > 波形の編集（逆再生、フェードなど）は [MASOSで波形を編集する](07-masos-editing.md) へ。
-
-[← README](../../README.md)　／　先に：[しくみ](../basics/01-how-it-works.md)
 
 - [MASOSとは](#what)
 - [GoTekで切り替える](#switch)
@@ -148,4 +148,4 @@ MASOSディスクの音は、楽器の音ではなく **録音用のまっさら
 
 ---
 
-**次に読む** → [MASOSで波形を編集する](07-masos-editing.md)
+[← 前：マルチサンプリングのレシピ](05-multisampling-recipes.md)　｜　[README](../../README.md)　｜　[次：MASOSで波形を編集する →](07-masos-editing.md)

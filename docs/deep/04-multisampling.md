@@ -1,10 +1,10 @@
-# マルチサンプリング：しくみと手順
+# マルチサンプリング
+
+[README](../../README.md)　›　ルート3：作り込み　›　4. マルチサンプリング
 
 > **このページでできること**
 > LOWERとUPPERにそれぞれ最大8音、合計16音を録って鍵盤に並べます。楽器を細かく録る、ドラムキットを作る、などができます。
 > ただし **音が増えるほど1音あたりの録音時間は短く** なります。具体例は [マルチサンプリングのレシピ](05-multisampling-recipes.md) へ。
-
-[← README](../../README.md)　／　先に：[61鍵で弾く](../basics/07-play-61-keys.md)
 
 - [8つの枠](#slots)
 - [[77] をonにする](#switch77)
@@ -151,4 +151,4 @@ LOWERの例です。UPPERは 0/PROG で「U」を選び、SAMPLE UPPER を使い
 
 ---
 
-**次に読む** → [マルチサンプリングのレシピ](05-multisampling-recipes.md)
+[← 前：音作りのアイデア](03-sound-design.md)　｜　[README](../../README.md)　｜　[次：マルチサンプリングのレシピ →](05-multisampling-recipes.md)

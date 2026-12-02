@@ -1,9 +1,9 @@
 # 困ったとき
 
+[README](../../README.md)　›　ルート2：サンプリング　›　8. 困ったとき
+
 > **このページでできること**
 > 症状から原因と対処を探す。どれにも当てはまらないときは、[空ディスクの読み込み](06-first-recording.md#load-blank)からやり直すと、たいてい解決します。
-
-[← README](../../README.md)
 
 - [起動・ディスク・GoTek](#startup)
 - [録音のとき](#recording)
@@ -76,4 +76,4 @@
 
 ---
 
-[← README](../../README.md)
+[← 前：61鍵で弾く](07-play-61-keys.md)　｜　[README](../../README.md)
