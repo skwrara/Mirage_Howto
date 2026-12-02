@@ -8,12 +8,13 @@
 | 用語 | 意味 | くわしく |
 |---|---|---|
 | サンプリング | 音を録音すること。録った音もサンプルと呼ぶ | [しくみ](../basics/01-how-it-works.md) |
-| 元音キー | 録った音がそのままの高さ・長さで鳴る鍵盤（このマニュアルでの呼び方） | [しくみ](../basics/01-how-it-works.md) |
+| Unityキー | 録った音が元の高さ・長さで鳴る鍵盤。標準ではLowerが左のE（17番目）、Upperが右のA（46番目） | [しくみ](../basics/01-how-it-works.md) |
 | LOWER／UPPER | 鍵盤の左側／右側のエリア。それぞれ専用の記憶（メモリ）を持つ | [しくみ](../basics/01-how-it-works.md) |
-| スプリット | LOWERとUPPERの境目。標準は左から31番目と32番目の間 | [61鍵で弾く](../basics/03-play-61-keys.md) |
-| プログラム | 録った音の鳴らし方の設定（立ち上がり、余韻、明るさなど）。各側に4つ | [音作りのアイデア](../deep/03-sound-design.md#programs) |
-| サウンド | 録った音とプログラムをひとまとめにしたもの。ディスク1枚にLOWER・UPPERそれぞれ3つ入る | [保存とファイル管理](../basics/04-save-and-files.md) |
-| サンプル枠（ウェーブサンプル） | 録った音を入れる枠。各側に8つ。ルートAでは1番だけ使う | [マルチサンプリング](../deep/04-multisampling.md) |
+| Top Key | [72]。そのWavesampleが受け持つ一番上の鍵盤 | [しくみ](../basics/01-how-it-works.md) |
+| スプリット | LOWERとUPPERの境目。標準は左から31番目と32番目の間 | [61鍵で弾く](../basics/07-play-61-keys.md) |
+| Program（プログラム） | 鳴らし方の設定（エンベロープ、フィルターなど）。各側に4つ | [しくみ](../basics/01-how-it-works.md)、[音色を編集する](../basics/04-edit-sounds.md) |
+| Sound（サウンド） | WavesampleとProgramをひとまとめにした音色。ディスク1枚にLower・Upperそれぞれ3つ入る | [保存とプリセット管理](../basics/05-save-and-presets.md) |
+| Wavesample（ウェーブサンプル） | 録音された波形と、その音程・音量・Top Keyなどの設定。各側に最大8つ | [マルチサンプリング](../deep/04-multisampling.md) |
 | パラメーター | 番号で呼び出す設定項目。[73] のように書く | [パラメーター一覧](01-parameters.md) |
 | ページ | メモリの位置の単位。各側256ページ（00〜FF）。[73]=34 で1ページ約0.009秒 | [ループ](../deep/02-loops.md) |
 | 16進数 | 0〜9とA〜Fで数える表示（Aが10、Fが15）。FFが一番大きい | [ワークシート](03-worksheets.md#pages) |
@@ -27,6 +28,6 @@
 | OS | Mirageを動かすプログラム。起動時にディスクから読み込む | [MASOS](../deep/06-masos.md#what) |
 | 標準OS（Mirage OS） | ふつうのOS。演奏用。シーケンサーが使える | [MASOS](../deep/06-masos.md#what) |
 | MASOS | 音作り用のOS。波形の編集ができる。シーケンサーは使えない | [MASOS](../deep/06-masos.md) |
-| GoTek | フロッピーの代わりにUSBメモリを使う装置 | [保存とファイル管理](../basics/04-save-and-files.md) |
-| .hfe ファイル | GoTek用のディスクのファイル。1つがフロッピー1枚に当たる | [保存とファイル管理](../basics/04-save-and-files.md) |
-| MirageBlankDisk.hfe | USBメモリの「User Library」にある空ディスク。録音前の読み込みに使う | [はじめての録音](../basics/02-first-recording.md) |
+| GoTek | フロッピーの代わりにUSBメモリを使う装置 | [GoTekとディスク](../basics/02-gotek-and-disks.md) |
+| .hfe ファイル | GoTek用のディスクのファイル。1つがフロッピー1枚に当たる | [GoTekとディスク](../basics/02-gotek-and-disks.md) |
+| MirageBlankDisk.hfe | USBメモリの「User Library」にある空ディスク。録音前の読み込みに使う | [はじめての録音](../basics/06-first-recording.md) |

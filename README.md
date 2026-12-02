@@ -1,7 +1,7 @@
 # Ensoniq Mirage DSK-8 サンプリング・マニュアル
 
-Ensoniq Mirage DSK-8 で、自分で録った音を鍵盤で弾くためのマニュアルです。
-理屈は後回しにして、手を動かす順番で書いています。
+Ensoniq Mirage DSK-8 の音色の読み込み・編集・保存と、サンプリングの実践マニュアルです。
+演奏まわりの機能（MIDI、シーケンサー）は扱いません。
 
 - **機種**：Ensoniq Mirage DSK-8（フロッピードライブを **GoTek**＝USBメモリ式に交換した個体）
 - **OS**：標準OS（純正の Mirage OS）。音作り用OSの MASOS は、作り込み編で扱います
@@ -9,28 +9,34 @@ Ensoniq Mirage DSK-8 で、自分で録った音を鍵盤で弾くためのマ�
 
 ---
 
-## ルートA：録って弾く（まずはここから）
-
-上から順に読めば、録った音を61鍵で弾いて保存できるようになります。
+## ルート1：基本（読み込む・編集する・保存する）
 
 | | ページ | できること |
 |---|---|---|
-| 1 | [しくみ](docs/basics/01-how-it-works.md) | UPPERとLOWER、GoTek、パネル操作など、最初に知っておく5つのこと |
-| 2 | [はじめての録音](docs/basics/02-first-recording.md) | 1つの音を録って、鍵盤で弾いて、保存する（印刷用） |
-| 3 | [61鍵で弾く](docs/basics/03-play-61-keys.md) | 録った音を鍵盤全体で弾く。左右に2音録って、いい音で鳴らす |
-| 4 | [保存とファイル管理](docs/basics/04-save-and-files.md) | 保存・呼び出し、GoTek、パソコンでのファイル管理とバックアップ |
-| 5 | [困ったとき](docs/basics/05-troubleshooting.md) | 症状から原因と対処を探す |
-| — | [早見表](docs/basics/quick-reference.md) | 1ページにまとめた手順と設定（印刷用） |
+| 1 | [Mirageのしくみ](docs/basics/01-how-it-works.md) | 音色とディスクの階層構造、Lower/Upper、パネル操作の型 |
+| 2 | [GoTekとディスク](docs/basics/02-gotek-and-disks.md) | GoTekの操作、USBメモリの中身、ファイル管理とバックアップ |
+| 3 | [音色を読み込む](docs/basics/03-load-sounds.md) | ライブラリの読み込み、Program切り替え、Splitなしで61鍵に鳴らす |
+| 4 | [音色を編集する](docs/basics/04-edit-sounds.md) | 編集の型、よく触るパラメーター、Programの複製 |
+| 5 | [保存とプリセット管理](docs/basics/05-save-and-presets.md) | 保存、自分用プリセットの作り方、管理のルール |
 
-**印刷するなら**：「はじめての録音」と「早見表」の2ページ。
+## ルート2：サンプリング
 
-## ルートB：もっと作り込む
+| | ページ | できること |
+|---|---|---|
+| 6 | [はじめての録音](docs/basics/06-first-recording.md) | 1つの音を録って、弾いて、保存する（印刷用） |
+| 7 | [61鍵で弾く](docs/basics/07-play-61-keys.md) | 録った音を61鍵で。Lower/Upperに高低2音を録って音質を上げる |
+| 8 | [困ったとき](docs/basics/08-troubleshooting.md) | 症状から原因と対処を探す |
+| — | [早見表](docs/basics/quick-reference.md) | 手順と設定を1ページに（印刷用） |
 
-ルートAを一度やってから読んでください。どこから読んでも構いません。
+**印刷するなら**：「はじめての録音」と「早見表」。
+
+## ルート3：作り込み
+
+どこから読んでも構いません。
 
 | ページ | できること |
 |---|---|
-| [音質と音程のしくみ](docs/deep/01-sample-rate-and-pitch.md) | もっと長く録る、高音をきれいに録る。サンプリング周波数と元音キーの関係 |
+| [音質と音程のしくみ](docs/deep/01-sample-rate-and-pitch.md) | もっと長く録る、高音をきれいに録る。サンプリング周波数とUnityキーの関係 |
 | [ループ](docs/deep/02-loops.md) | 音を伸ばす、フレーズをくり返す、録った音からシンセの音を作る |
 | [音作りのアイデア](docs/deep/03-sound-design.md) | 4つの鳴らし方、コーラス、タッチ、ローファイ、半速録音、逆再生 |
 | [マルチサンプリング：しくみと手順](docs/deep/04-multisampling.md) | 最大16音を鍵盤に並べる |
@@ -52,10 +58,11 @@ Ensoniq Mirage DSK-8 で、自分で録った音を鍵盤で弾くためのマ�
 
 | やりたいこと | ページ |
 |---|---|
-| とにかく1音録って弾きたい | [はじめての録音](docs/basics/02-first-recording.md) |
-| 61鍵ぜんぶで弾きたい | [61鍵で弾く](docs/basics/03-play-61-keys.md) |
-| 録った音を保存したい・呼び出したい | [保存とファイル管理](docs/basics/04-save-and-files.md) |
-| 音が鳴らない、変な音になる | [困ったとき](docs/basics/05-troubleshooting.md) |
+| ライブラリの音色を読み込みたい | [音色を読み込む](docs/basics/03-load-sounds.md) |
+| 自分用のプリセットを作りたい | [保存とプリセット管理](docs/basics/05-save-and-presets.md) |
+| とにかく1音録って弾きたい | [はじめての録音](docs/basics/06-first-recording.md) |
+| 61鍵ぜんぶで弾きたい | [61鍵で弾く](docs/basics/07-play-61-keys.md) |
+| 音が鳴らない、変な音になる | [困ったとき](docs/basics/08-troubleshooting.md) |
 | もっと長く録りたい・音質を上げたい | [音質と音程のしくみ](docs/deep/01-sample-rate-and-pitch.md) |
 | 音を伸ばしたい | [ループ](docs/deep/02-loops.md) |
 | 音を厚く・表情豊かにしたい | [音作りのアイデア](docs/deep/03-sound-design.md) |
@@ -68,6 +75,6 @@ Ensoniq Mirage DSK-8 で、自分で録った音を鍵盤で弾くためのマ�
 
 ## このマニュアルの状態
 
-- ルートA（録って弾く）の内容は実機で確認済みです。ルートBは資料をもとにした草稿で、実機での確認はこれからです
+- サンプリングの基本（6・7）は実機で確認済みです。作り込み（ルート3）は資料をもとにした草稿で、実機での確認はこれからです
 - Ensoniqの資料（Musician's Manual、Advanced Sampler's Guide）と GoTekキットの説明書をもとに書き起こしています。資料どうしで食い違う箇所は Advanced Sampler's Guide に合わせています
 - 誤りや、実機で動きが違った点があれば、Issue でお知らせください
