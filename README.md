@@ -30,21 +30,21 @@ Ensoniq Mirage DSK-8 で、自分で録った音を鍵盤で弾くためのマ�
 
 | ページ | できること |
 |---|---|
-| [音質と音程のしくみ](docs/deep/sample-rate-and-pitch.md) | もっと長く録る、高音をきれいに録る。サンプリング周波数と元音キーの関係 |
-| [ループ](docs/deep/loops.md) | 音を伸ばす、フレーズをくり返す、録った音からシンセの音を作る |
-| [音作りのアイデア](docs/deep/sound-design.md) | 4つの鳴らし方、コーラス、タッチ、ローファイ、半速録音、逆再生 |
-| [マルチサンプリング：しくみと手順](docs/deep/multisampling.md) | 最大16音を鍵盤に並べる |
-| [マルチサンプリングのレシピ](docs/deep/multisampling-recipes.md) | 61鍵に4音、ドラムキットなど |
-| [MASOS](docs/deep/masos.md) | 音作り用のOSとは何か。GoTekでの切り替え方 |
-| [MASOSで波形を編集する](docs/deep/masos-editing.md) | 逆再生、フェード、コピー、2つの波形を混ぜる |
+| [音質と音程のしくみ](docs/deep/01-sample-rate-and-pitch.md) | もっと長く録る、高音をきれいに録る。サンプリング周波数と元音キーの関係 |
+| [ループ](docs/deep/02-loops.md) | 音を伸ばす、フレーズをくり返す、録った音からシンセの音を作る |
+| [音作りのアイデア](docs/deep/03-sound-design.md) | 4つの鳴らし方、コーラス、タッチ、ローファイ、半速録音、逆再生 |
+| [マルチサンプリング：しくみと手順](docs/deep/04-multisampling.md) | 最大16音を鍵盤に並べる |
+| [マルチサンプリングのレシピ](docs/deep/05-multisampling-recipes.md) | 61鍵に4音、ドラムキットなど |
+| [MASOS](docs/deep/06-masos.md) | 音作り用のOSとは何か。GoTekでの切り替え方 |
+| [MASOSで波形を編集する](docs/deep/07-masos-editing.md) | 逆再生、フェード、コピー、2つの波形を混ぜる |
 
 ## 調べるとき
 
 | ページ | 内容 |
 |---|---|
-| [パラメーター一覧](docs/reference/parameters.md) | すべての番号の意味。どんなときに使うか、どうなるか、関係する番号 |
-| [用語集](docs/reference/glossary.md) | マニュアルに出てくる言葉 |
-| [ワークシート](docs/reference/worksheets.md) | 録音メモ、マルチサンプリング計画シート、鍵盤番号表、ページと時間の換算表 |
+| [パラメーター一覧](docs/reference/01-parameters.md) | すべての番号の意味。どんなときに使うか、どうなるか、関係する番号 |
+| [用語集](docs/reference/02-glossary.md) | マニュアルに出てくる言葉 |
+| [ワークシート](docs/reference/03-worksheets.md) | 録音メモ、マルチサンプリング計画シート、鍵盤番号表、ページと時間の換算表 |
 
 ---
 
@@ -56,13 +56,13 @@ Ensoniq Mirage DSK-8 で、自分で録った音を鍵盤で弾くためのマ�
 | 61鍵ぜんぶで弾きたい | [61鍵で弾く](docs/basics/03-play-61-keys.md) |
 | 録った音を保存したい・呼び出したい | [保存とファイル管理](docs/basics/04-save-and-files.md) |
 | 音が鳴らない、変な音になる | [困ったとき](docs/basics/05-troubleshooting.md) |
-| もっと長く録りたい・音質を上げたい | [音質と音程のしくみ](docs/deep/sample-rate-and-pitch.md) |
-| 音を伸ばしたい | [ループ](docs/deep/loops.md) |
-| 音を厚く・表情豊かにしたい | [音作りのアイデア](docs/deep/sound-design.md) |
-| 逆再生したい | [音作りのアイデア](docs/deep/sound-design.md#reverse) |
-| ドラムキットを作りたい | [マルチサンプリングのレシピ](docs/deep/multisampling-recipes.md#drums) |
-| MASOSに切り替えたい | [MASOS](docs/deep/masos.md#switch) |
-| 番号の意味を知りたい | [パラメーター一覧](docs/reference/parameters.md) |
+| もっと長く録りたい・音質を上げたい | [音質と音程のしくみ](docs/deep/01-sample-rate-and-pitch.md) |
+| 音を伸ばしたい | [ループ](docs/deep/02-loops.md) |
+| 音を厚く・表情豊かにしたい | [音作りのアイデア](docs/deep/03-sound-design.md) |
+| 逆再生したい | [音作りのアイデア](docs/deep/03-sound-design.md#reverse) |
+| ドラムキットを作りたい | [マルチサンプリングのレシピ](docs/deep/05-multisampling-recipes.md#drums) |
+| MASOSに切り替えたい | [MASOS](docs/deep/06-masos.md#switch) |
+| 番号の意味を知りたい | [パラメーター一覧](docs/reference/01-parameters.md) |
 
 ---
 
